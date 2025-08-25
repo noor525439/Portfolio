@@ -2,13 +2,7 @@ import React from 'react'
 import {motion} from "framer-motion"
 const Contact = () => {
   return (
-    <motion.div
-    
-    
-    initial={{opacity:0,x:200}}
-    transition={{duration:1}}
-    whileInView={{opacity:1,x:0}}
-    viewport={{once:true}}
+    <div
     
     className="bg-black text-white py-20"id='contact' >
       <div className="container mx-auto px-8 md:px-16 lg:px-24">
@@ -43,7 +37,7 @@ const Contact = () => {
                     placeholder='Enter You Name'/>
                 </div>
                 <div>
-                    <label htmlFor="emial" className='block mb-2'>Email</label>
+                    <label htmlFor="email" className='block mb-2'>Email</label>
                     <input type="text" 
                     className='w-full p-2 rounded bg-gray-800 border border-gray-600 focus:outline-none
                     focus:border-green-400'
@@ -63,7 +57,7 @@ const Contact = () => {
           </div>
         </div>
       </div>
-    </motion.div>
+    </div>
   )
 }
 export default Contact
